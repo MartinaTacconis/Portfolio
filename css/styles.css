@@ -146,6 +146,29 @@ header {
   }
 }
 
+/* Anchor jumps land below the sticky header */
+section[id] {
+  scroll-margin-top: 80px;
+}
+
+/* Navbar on small screens: links wrap under the name */
+@media (max-width: 768px) {
+  .navbar {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    padding: 0.6rem 1rem;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    gap: 0.3rem;
+  }
+
+  .nav-links a {
+    padding: 0.25rem 0.55rem;
+  }
+}
+
 /* ---------- SEZIONI & HERO ---------- */
 
 main {
@@ -428,6 +451,7 @@ main {
 .card-title {
   font-size: 1rem;
   margin-bottom: 0.35rem;
+  color: var(--text-main);
 }
 
 .card-meta {
